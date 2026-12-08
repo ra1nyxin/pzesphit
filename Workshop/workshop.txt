@@ -1,0 +1,5 @@
+version=1
+title=pzesphit
+description=Connect local damage and panic to an ESP32 bridge. Red HIT text is visible to nearby players.
+tags=Build 42;Multiplayer
+visibility=public

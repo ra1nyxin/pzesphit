@@ -1,0 +1,4 @@
+name=pzesphit
+id=pzesphit
+modversion=1.0.4
+description=Send local damage and panic notifications to an ESP32 bridge.
