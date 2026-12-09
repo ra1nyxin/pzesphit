@@ -1,6 +1,8 @@
+<img width="100%" height="100%" alt="awa" src="https://github.com/user-attachments/assets/05d595fc-83a8-491d-951e-75be99c1efc9" />
+
 # pzesphit
 
-《僵尸毁灭工程》Build 42 本地通知小模组 qwq。角色持续掉血或恐慌时，通知本机 ESP32 通信桥发送 `HIT 1`；状态结束后停止。
+《僵尸毁灭工程》Build 42 本地通知小模组。角色持续掉血或恐慌时，通知本机 ESP32 通信桥发送 `HIT 1`；状态结束后停止。
 
 先确保 ESP32-S3 已烧录好所需固件、通电并连接电脑，然后在 PowerShell 中依次运行：
 
